@@ -1,0 +1,5 @@
+"The hippocampus is crucial for memory formation.",
+"The cerebellum coordinates voluntary movements.",
+"The amygdala processes emotions like fear and pleasure.",
+"The corpus callosum connects the brain's two hemispheres.",
+"The prefrontal cortex is key to decision-making and personality."
